@@ -40,3 +40,11 @@ def agregar(patente, tipo, anio, precio):
     }
     vehiculos.append(auto)
     print("Vehiculo registrado con exito")
+
+def mostrar(patente):
+    posicion = buscar(patente)
+    if posicion >=0:
+        print(f"Patente encontrada: {vehiculos[posicion]}")
+    else:
+        print("Patente no encontrada")
+        
